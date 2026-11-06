@@ -7,7 +7,9 @@ Welcome to the official class project repository! This is where students upload,
 - 🔖 **Class Website:** [https://gentle-wave-077f4350f.7.azurestaticapps.net/](https://gentle-wave-077f4350f.7.azurestaticapps.net/)
 - 🕹️ **MakeCode Arcade Editor:** [https://arcade.makecode.com](https://arcade.makecode.com)
 - 📥 **Quick Drop-Box Folder:** [`projects/submissions/`](projects/submissions/)
-- 🎫 **Submit via Issue Form:** [**Click here to submit a project**](../../issues/new?template=submit-makecode-project.yml)
+- 🚀 **Submit Your Game (No GitHub Account Needed!):** [**Open Student Project Drop-Box Form**](https://ecacodingsubmits2026.z20.web.core.windows.net/)
+- 📥 **Teacher Inbox:** [Open Teacher Release Dashboard](https://ecacodingsubmits2026.z20.web.core.windows.net/#teacher)
+- 🎫 **Submit via Issue Form (GitHub login):** [Submit a project on GitHub](../../issues/new?template=submit-makecode-project.yml)
 
 ---
 
